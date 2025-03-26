@@ -119,14 +119,43 @@
 ```
 400: User error
 {
-  "error": "invalid player id"
+  "error": "string"
 }
 ```
 
 ```
 500: Server error
 {
-  "error": "internal server error"
+  "error": "string"
 }
 ```
 
+### /game/{gameId}
+* Returns game information by id
+#### Type: GET
+#### Responses:
+
+```
+200: Successful operation
+{
+  "game_id": 1,
+  "id_player_1": 1,
+  "id_player_2", 2,
+  "status": "not_started", // not_started/running/finished
+  "scores": { ... }, // Current score or final score if game finished
+}
+```
+
+```
+400: User error
+{
+  "error": "string"
+}
+```
+
+```
+500: Server error
+{
+  "error": "string"
+}
+```
