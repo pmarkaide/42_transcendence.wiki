@@ -130,7 +130,7 @@
 }
 ```
 
-### /game/{gameId}
+### `/game/{gameId}`
 * Returns game information by id
 #### Type: GET
 #### Responses:
