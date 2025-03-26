@@ -185,7 +185,7 @@
 }
 ```
 
-##Matchmaking
+## Matchmaking
 
 ### `/matchmaking/add`
 * Add user to the matchmaking queue
