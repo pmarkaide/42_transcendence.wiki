@@ -98,4 +98,27 @@
 ## Game
 
 ### `/game/new`
+* Creates a new game
+#### Type: POST
+#### Request body:
+{
+  "id_player1": 1,
+  "id_player2": 2 
+}
+
+#### Responses
+200: Successful operation
+{
+  "game_id": 1
+}
+
+400: User error
+{
+  "error": "invalid player id"
+}
+
+500: Server error
+{
+  "error": "internal server error"
+}
 
