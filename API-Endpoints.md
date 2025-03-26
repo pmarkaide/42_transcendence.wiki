@@ -23,14 +23,14 @@
 ```
 400: User error
 {
-  "error": "Username already in use"
+  "error": "string"
 }
 ```
 
 ```
 500: Server error
 {
-  "error": "internal server error"
+  "error": "string"
 }
 ```
 
@@ -76,14 +76,14 @@
 ```
 400: User error
 {
-  "error": "Invalid password"
+  "error": "string"
 }
 ```
 
 ```
 500: Server error
 {
-  "error": "internal server error"
+  "error": "string"
 }
 ```
 
@@ -108,14 +108,14 @@
 ```
 400: User error
 {
-  "error": "Invalid token"
+  "error": "string"
 }
 ```
 
 ```
 500: Server error
 {
-  "error": "internal server error"
+  "error": "string"
 }
 ```
 ## Game
