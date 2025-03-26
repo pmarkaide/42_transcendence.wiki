@@ -197,6 +197,9 @@
   "id_player": 1
 }
 ```
+
+#### Responses
+
 ```
 200: Successful operation
 {
@@ -230,6 +233,9 @@
   "id_player": 1
 }
 ```
+
+#### Responses
+
 ```
 200: Successful operation
 {
