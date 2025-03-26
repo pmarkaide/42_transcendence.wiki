@@ -166,8 +166,74 @@
   "game_id": 1,
   "id_player_1": 1,
   "id_player_2", 2,
-  "status": "not_started", // not_started/running/finished
+  "status": "not_started", // not_started/running/finished/aborted
   "scores": { ... }, // Current score or final score if game finished
+}
+```
+
+```
+400: User error
+{
+  "error": "string"
+}
+```
+
+```
+500: Server error
+{
+  "error": "string"
+}
+```
+
+##Matchmaking
+
+### `/matchmaking/add`
+* Add user to the matchmaking queue
+#### Type: POST
+#### Request body:
+
+```
+{
+  "id_player": 1
+}
+```
+```
+200: Successful operation
+{
+  "id_player": 1
+}
+```
+
+```
+400: User error
+{
+  "error": "string"
+}
+```
+
+```
+500: Server error
+{
+  "error": "string"
+}
+```
+
+***
+
+### `/matchmaking/remove`
+* Remove user from the matchmaking queue
+#### Type: POST
+#### Request body:
+
+```
+{
+  "id_player": 1
+}
+```
+```
+200: Successful operation
+{
+  "id_player": 1
 }
 ```
 
