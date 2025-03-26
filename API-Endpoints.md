@@ -34,6 +34,17 @@
 }
 ```
 
+***
+
+### `/user/{userId}`
+* Updates user information
+#### Type: PUT
+#### Request body:
+
+* **TODO**
+
+***
+
 ### `/user/login`
 * Logs in a user
 #### Type: POST
@@ -65,6 +76,8 @@
   "error": "internal server error"
 }
 ```
+
+***
 
 ### `/user/logout`
 * Logs out a user
@@ -129,6 +142,8 @@
   "error": "string"
 }
 ```
+
+***
 
 ### `/game/{gameId}`
 * Returns game information by id
