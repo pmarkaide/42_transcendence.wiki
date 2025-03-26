@@ -37,6 +37,16 @@
 ***
 
 ### `/user/{userId}`
+* Get user information
+#### Type: GET
+#### Responses:
+
+* **TODO**
+
+
+***
+
+### `/user/{userId}`
 * Updates user information
 #### Type: PUT
 #### Request body:
